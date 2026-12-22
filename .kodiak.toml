@@ -5,6 +5,9 @@ automerge_label = "automerge"
 method = "squash"
 delete_branch_on_merge = true
 blocking_labels = ["wip", "do-not-merge"]
+# Keep `automerge` on any PR that hits a merge conflict instead of stripping
+# it, so the PR merges on its own once the conflict clears.
+notify_on_conflict = false
 
 [approve]
 # Approve by PR author, not by label: anyone with Triage access can attach
