@@ -78,6 +78,7 @@
   "overrides": {
     "graceful-fs": "^4.2.11",
     "natives": "npm:@nolyfill/natives@^1.0.42",
-    "cross-spawn": "^6.0.8"
+    "cross-spawn": "^6.0.8",
+    "axios": "^0.36.0"
   }
 }
